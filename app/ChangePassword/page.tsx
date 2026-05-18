@@ -187,7 +187,7 @@ const PharmacyHero = ({ isDarkMode }) => {
                 </div>
                 
                 <p className="text-2xl leading-relaxed font-light opacity-90 mb-12  inline-block">
-                    Secure your account with a strong, new password. Regular password changes help maintain system integrity and data safety.
+                    Secure your account with a strong, new password. Regular password changes help maintain system and data safety.
                 </p>
                 
                  <div className="flex justify-center items-center space-x-12 animate-fadeInUp delay-500">
